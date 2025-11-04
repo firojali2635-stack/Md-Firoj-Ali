@@ -1,0 +1,5 @@
+{
+  "name": "Haunted Reels AI",
+  "description": "A horror video generator that uses a chilling prompt to create a short, spooky video using the Gemini API. Experience AI-powered horror content generation.",
+  "requestFramePermissions": []
+}
